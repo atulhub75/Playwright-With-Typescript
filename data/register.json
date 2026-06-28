@@ -1,0 +1,16 @@
+[
+    {
+        "firstName":"Alice",
+        "lastName": "smith",
+        "telephone":"8907347890",
+        "password":"admin123",
+        "subscribe":"Yes"
+    },
+    {
+        "firstName":"don",
+        "lastName": "gagu",
+        "telephone":"8907347890",
+        "password":"admin123",
+        "subscribe":"No"
+    }
+]
